@@ -80,7 +80,7 @@
     record: [
       ['certifications', '10 completed, 2024-2026'],
       ['languages', 'FA C2 · EN C2 · AZ C2 · DE C1 · TR B2 · AR B1 · ZH HSK-2 · FR A1 · ES A1'],
-      ['repos', '7 public, including this site']
+      ['repos', '11 public, including this site']
     ],
     skills: [
       ['rust', 'primary craft - ML tooling'],
@@ -108,8 +108,16 @@
     ],
     repos: [
       ['ybreakless.github.io', 'this site - HTML, CSS, vanilla JS'],
+      ['x-hair', 'Rust - anti-cheat-safe crosshair overlay (egui, X11/Wayland)'],
+      ['dualtitle', 'Python - dual-subtitle overlay, spoken audio, dictionary HUD'],
+      ['Krebs', 'Rust - open-source note app'],
+      ['Ludo', 'Rust - fast game launcher, Steam/Epic + cloud saves'],
+      ['Surf', 'Rust - local-first accounting and invoicing'],
+      ['GermanRoadMap', 'HTML - German certificate prep roadmap'],
       ['Image2dot', 'Python - image to dot-matrix conversion'],
-      ['Awesome-AI-ImageStyles', 'a collected reference list']
+      ['Awesome-AI-ImageStyles', 'a collected reference list'],
+      ['Velo', 'repository'],
+      ['ff2fdm', 'repository']
     ]
   };
 
